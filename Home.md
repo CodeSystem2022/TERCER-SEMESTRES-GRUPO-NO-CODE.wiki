@@ -1,1 +1,1 @@
-Welcome to the TERCER-SEMESTRES-GRUPO-NO-CODE wiki!
+Bienvenidos to the TERCER-SEMESTRES-GRUPO-NO-CODE wiki!
