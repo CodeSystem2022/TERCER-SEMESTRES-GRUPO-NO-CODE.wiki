@@ -1,4 +1,4 @@
-Java es un lenguaje de programación popular y ampliamente utilizado que se utiliza en una variedad de aplicaciones y sistemas. Aquí hay un resumen de algunos de los usos más comunes de Java en la programación:
+# Java # es un lenguaje de programación popular y ampliamente utilizado que se utiliza en una variedad de aplicaciones y sistemas. Aquí hay un resumen de algunos de los usos más comunes de Java en la programación:
 
 Desarrollo de aplicaciones empresariales: Java es muy popular en el desarrollo de aplicaciones empresariales. Debido a su capacidad para manejar grandes cantidades de datos y su facilidad de integración con otras tecnologías, Java se utiliza a menudo para desarrollar sistemas de gestión de contenidos, aplicaciones de comercio electrónico, sistemas de seguimiento de inventario y más.
 
