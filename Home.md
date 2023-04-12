@@ -1,1 +1,1 @@
-Bienvenidos to the TERCER-SEMESTRES-GRUPO-NO-CODE wiki!
+Bienvenidos a las Wikis del Grupo NO CODE!
