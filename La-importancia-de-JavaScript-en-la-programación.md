@@ -1,4 +1,3 @@
-La importancia de JAvaScript en la programación
 JavaScript (JS) es un lenguaje de programación que se utiliza principalmente en la web para hacer páginas web interactivas y dinámicas. En la actualidad, JavaScript es uno de los lenguajes de programación más populares y utilizados en el mundo.
 
 La importancia de JavaScript en la programación se debe a varias razones:
